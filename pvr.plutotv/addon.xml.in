@@ -22,6 +22,7 @@
       <screenshot>resources/screenshots/screenshot-03.jpg</screenshot>
     </assets>
     <summary lang="bs_BA">Pluto.tv PVR klijent</summary>
+    <summary lang="ca_ES">Client PVR de Pluto.tv</summary>
     <summary lang="cs_CZ">Klient PVR pro Pluto.tv</summary>
     <summary lang="da_DK">Pluto.tv PVR-klient</summary>
     <summary lang="de_DE">Pluto.tv PVR Client</summary>
@@ -40,6 +41,7 @@
     <summary lang="uk_UA">PVR-клієнт Pluto.tv</summary>
     <summary lang="zh_CN">Pluto.tv PVR 客户端</summary>
     <description lang="bs_BA">Pluto.tv PVR klijent. Napomena: Ovo nije službeni dodatak za pluto.tv i nije povezan s pluto.tv. Razvili su ga volonteri.</description>
+    <description lang="ca_ES">Client PVR de Pluto.tv. Nota: aquest no és un complement oficial de pluto.tv i no té cap relació amb pluto.tv. L&apos;han desenvolupat voluntaris.</description>
     <description lang="cs_CZ">Klient PVR pro Pluto.tv. Poznámka: Toto není oficiální doplněk pluto.tv a nemá se službou pluto.tv žádnou souvislost. Vyvinuli jej dobrovolníci.</description>
     <description lang="da_DK">Pluto.tv PVR-klient. Bemærk: Dette er ikke et officielt pluto.tv-add-on og er ikke relateret til pluto.tv. Det er udviklet af frivillige.</description>
     <description lang="de_DE">Pluto.tv PVR Client. Hinweis: Dies ist kein offizielles Pluto.tv-Addon und steht nicht in Verbindung zu Pluto.tv. Es wurde von Freiwilligen entwickelt.</description>
