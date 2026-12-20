@@ -9,6 +9,7 @@
 
 #pragma once
 
+#include <ctime>
 #include <string>
 
 class Utils
